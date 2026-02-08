@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kyrgyz → English Translator</title>
+</head>
+<body>
+    <h2>Kyrgyz → English Machine Translation</h2>
+
+    <form method="POST">
+        <textarea name="sentence" rows="4" cols="60"
+                  placeholder="Enter Kyrgyz sentence">{{ source }}</textarea><br><br>
+        <button type="submit">Translate</button>
+    </form>
+
+    {% if translation %}
+        <h3>Translation:</h3>
+        <p><b>{{ translation }}</b></p>
+    {% endif %}
+</body>
+</html>
